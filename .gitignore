@@ -1,0 +1,39 @@
+# Build artifacts
+bin/
+!bin/.gitkeep
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dependencies
+.venv/
+node_modules/
+
+# Environment variables & secrets
+.env
+!.env.example
+
+# Generated code
+gen/
+!gen/.gitkeep
+
+# Infra
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+override.tofu
+
+# Test coverage
+.coverage
+htmlcov/
+
+# IDE and operating system files
+.DS_Store
+.idea/
+Thumbs.db
+.vscode/
+

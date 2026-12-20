@@ -1,0 +1,9 @@
+# Default owner for everything
+* @facet-acq/core
+
+# Specific files and directories
+/docs/ @facet-acq/docs
+
+# Override a broader rule later in the file
+LICENSE @djfurman
+
