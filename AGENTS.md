@@ -25,3 +25,11 @@ before every commit.
 - To find something, read `INDEX.md` first, then open only the files you need.
 - Update `INDEX.md` in the same commit that adds, renames or removes a file it
   lists, or changes that file's status.
+
+## Generated text
+
+- Keep all generated text as concise as possible, including documentation, ADRs,
+  comments, commit messages and replies.
+- Always include references to actual documentation, preferring primary sources.
+- Open each reference and confirm it supports the claim. Never cite from memory.
+- If no documentation exists, say so and label the claim as an assumption.
