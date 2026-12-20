@@ -1,5 +1,16 @@
 # Agent instructions
 
+## Scope
+
+FACET is a *federated* system, not a *federal* one. It automates procure-to-pay
+for any public institution.
+
+- Keep domains, components and interfaces neutral across jurisdictions.
+- Treat regulations as jurisdiction-specific rules. FAR and DFARS are one set;
+  a state's or another nation's are equally valid.
+- Write "public procurement", not "federal procurement", unless the text is
+  specifically about US federal rules or systems.
+
 ## Public content
 
 This repository is public. Treat every commit, commit message, ADR, issue and
